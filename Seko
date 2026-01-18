@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en"> <!-- Default, akan diubah oleh JS -->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title id="pageTitle">18+ Exclusive Collection</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      background: #0f0f0f;
+      color: #e0e0e0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    h1 { font-size: clamp(2.5rem, 8vw, 5rem); margin-bottom: 20px; text-shadow: 0 0 15px rgba(255,50,100,0.6); color: #ff3366; }
+    .warning {
+      background: rgba(255,0,0,0.25);
+      border: 2px solid #ff3366;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 30px;
+      text-align: center;
+      max-width: 700px;
+    }
+    .teaser-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      width: 100%;
+      max-width: 1200px;
+    }
+    .teaser-card {
+      position: relative;
+      overflow: hidden;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+      cursor: pointer;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .teaser-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 15px 40px rgba(255,50,100,0.4);
+    }
+    .teaser-img {
+      width: 100%;
+      height: auto;
+      display: block;
+      filter: blur(12px) brightness(0.55);
+      transition: filter 0.5s ease;
+    }
+    .teaser-card:hover .teaser-img {
+      filter: blur(5px) brightness(0.8);
+    }
+    .overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: rgba(0,0,0,0.6);
+      color: white;
+      text-align: center;
+      pointer-events: none;
+    }
+    .overlay h3 { font-size: 1.8rem; margin-bottom: 8px; }
+    .click-area { position: absolute; inset: 0; z-index: 10; }
+  </style>
+</head>
+<body>
+
+  <h1 data-i18n="title">18+ Exclusive Collection</h1>
+
+  <div class="warning" data-i18n="warning">
+    <strong>WARNING:</strong> This content contains explicit adult material (NSFW).<br>
+    For visitors aged 18 and above only.<br>
+    By continuing, you confirm you are of legal age and agree to the terms.
+  </div>
+
+  <div class="teaser-gallery">
+    
+    <!-- Teaser 1 -->
+    <div class="teaser-card">
+      <img class="teaser-img" 
+           src="https://www.shutterstock.com/image-vector/sensitive-content-blurred-vector-background-260nw-2295942359.jpg" 
+           alt="Blurred nude teaser">
+      <div class="overlay">
+        <h3 data-i18n="teaser1_title">18+ ONLY</h3>
+        <p data-i18n="teaser1_desc">Sensitive Content</p>
+      </div>
+      <a href="https://topsmarsm.com/s?a=132924&sm=7871&co=179710&mt=18&s1=Mm&s2=Mm" target="_blank" rel="nofollow noopener noreferrer" class="click-area"></a>
+    </div>
+
+    <!-- Teaser 2 -->
+    <div class="teaser-card">
+      <img class="teaser-img" 
+           src="https://www.shutterstock.com/image-vector/censorship-pixelated-effect-blurred-pixels-600w-2694425589.jpg" 
+           alt="Pixel censored nude">
+      <div class="overlay">
+        <h3 data-i18n="teaser2_title">NSFW Gallery</h3>
+        <p data-i18n="teaser2_desc">Blurred Beauty</p>
+      </div>
+      <a href="https://topsmarsm.com/s?a=132924&sm=7871&co=179710&mt=18&s1=Mm&s2=Mm" target="_blank" rel="nofollow noopener noreferrer" class="click-area"></a>
+    </div>
+
+    <!-- Teaser 3 -->
+    <div class="teaser-card">
+      <img class="teaser-img" 
+           src="https://www.shutterstock.com/image-vector/censored-sign-pixel-blur-square-260nw-2044946324.jpg" 
+           alt="Censored adult content">
+      <div class="overlay">
+        <h3 data-i18n="teaser3_title">Explicit 18+</h3>
+        <p data-i18n="teaser3_desc">Click to Reveal</p>
+      </div>
+      <a href="https://topsmarsm.com/s?a=132924&sm=7871&co=179710&mt=18&s1=Mm&s2=Mm" target="_blank" rel="nofollow noopener noreferrer" class="click-area"></a>
+    </div>
+
+  </div>
+
+  <script>
+    // Translations object
+    const translations = {
+      en: {
+        title: "18+ Exclusive Collection",
+        warning: "<strong>WARNING:</strong> This content contains explicit adult material (NSFW).<br>For visitors aged 18 and above only.<br>By continuing, you confirm you are of legal age and agree to the terms.",
+        teaser1_title: "18+ ONLY",
+        teaser1_desc: "Sensitive Content",
+        teaser2_title: "NSFW Gallery",
+        teaser2_desc: "Blurred Beauty",
+        teaser3_title: "Explicit 18+",
+        teaser3_desc: "Click to Reveal"
+      },
+      id: {
+        title: "Koleksi Eksklusif 18+",
+        warning: "<strong>PERINGATAN:</strong> Konten ini mengandung materi dewasa eksplisit (NSFW).<br>Hanya untuk pengunjung berusia 18 tahun ke atas.<br>Dengan melanjutkan, Anda menyatakan sudah cukup umur dan setuju dengan syarat.",
+        teaser1_title: "18+ SAJA",
+        teaser1_desc: "Konten Sensitif",
+        teaser2_title: "Galeri NSFW",
+        teaser2_desc: "Kecantikan yang Diblur",
+        teaser3_title: "Eksplisit 18+",
+        teaser3_desc: "Klik untuk Membuka"
+      }
+    };
+
+    // Detect browser language (ambil 2 huruf pertama, misal 'id', 'en', 'fr')
+    let userLang = (navigator.languages && navigator.languages[0]) || navigator.language || navigator.userLanguage || 'en';
+    userLang = userLang.toLowerCase().substring(0, 2);
+
+    // Pilih bahasa yang tersedia, fallback ke 'en'
+    const lang = translations[userLang] ? userLang : 'en';
+
+    // Update <html lang>
+    document.documentElement.lang = lang;
+
+    // Update title
+    document.getElementById('pageTitle').textContent = translations[lang].title;
+
+    // Update semua elemen dengan data-i18n
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const key = el.getAttribute('data-i18n');
+      if (translations[lang][key]) {
+        el.innerHTML = translations[lang][key]; // Gunakan innerHTML karena ada <br> & <strong>
+      }
+    });
+  </script>
+
+</body>
+</html>
